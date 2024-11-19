@@ -1,5 +1,18 @@
 # Contribution Guidelines for the Project Constitution
 
+## Foundational Concepts
+Before contributing, it’s important to familiarize yourself with key governance concepts that guide our discussions and decisions. For detailed descriptions of these concepts, please refer to the [Foundational Concepts](Foundational-Concepts.md) document. Key concepts include:
+
+- **Negative and Positive Rights**
+- **Human Rights vs. Citizen Rights**
+- **Equality and Non-Discrimination**
+- **Rule of Law**
+- **Separation of Powers**
+- **Federalism**
+- **Democratic Principles**
+
+Understanding these concepts will help ensure clarity and consistency in our contributions.
+
 ## Contribution Process
 
 ### Overview of Contributions
