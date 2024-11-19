@@ -1,7 +1,7 @@
 # Contribution Guidelines for the Project Constitution
 
 ## Home
-Welcome to the Project Constitution Wiki! This repository aims to collaboratively draft and refine the constitution for the European Federal Government. Your contributions are essential in making this a comprehensive and inclusive document.
+Welcome to the Project Constitution Wiki! This repository aims to collaboratively draft and refine the constitution for the European Federal Government. While your contributions are essential in making this a comprehensive and inclusive document, please note that this project is not official; rather, it serves as a sociological and experimental endeavor, encouraging engagement and fun exploration of governance concepts.
 
 ---
 
