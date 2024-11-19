@@ -1,10 +1,5 @@
 # Contribution Guidelines for the Project Constitution
 
-## Home
-Welcome to the Project Constitution Wiki! This repository aims to collaboratively draft and refine the constitution for the European Federal Government. While your contributions are essential in making this a comprehensive and inclusive document, please note that this project is not official; rather, it serves as a sociological and experimental endeavor, encouraging engagement and fun exploration of governance concepts.
-
----
-
 ## Contribution Process
 
 ### Overview of Contributions
@@ -21,7 +16,7 @@ All contributions will undergo a review process where the community provides fee
 
 ---
 
-## Qualitative Properties of Contributions
+### Qualitative Properties of Contributions
 
 1. **Clarity**: 
    - Use clear and concise language to ensure that all provisions are easily understood. Ambiguity can lead to misinterpretation of the articles.
@@ -43,10 +38,3 @@ All contributions will undergo a review process where the community provides fee
 
 7. **Public Participation**: 
    - Encourage involvement and input from all stakeholders, including citizens and interest groups, to ensure that the constitution reflects collective values and priorities.
-
----
-
-## Additional Resources
-- Refer to relevant documents and treaties for guidance on best practices.
-- If you have questions or need assistance, please reach out to the project leads through the contact information available in the repository.
-
